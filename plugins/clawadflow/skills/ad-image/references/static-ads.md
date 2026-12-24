@@ -17,6 +17,7 @@ Brand, only if the user wants it
 
 Checks
 - The picture has no baked-in text, so a new size or language never needs a new picture.
+- Another format is another placement in `render_static_ad`, which lays the ad out anew. Do not resize, crop or pad a finished ad: that leaves bars or cuts the copy.
 - One variable changes between variants.
 - Headline under 8 words where possible; long ones are shrunk to fit.
 - A headline of two lines breaks after a comma where it can. Without a comma it may split a Vietnamese word ("chậm / rãi"): join the syllables of each word with a no-break space (U+00A0), or put one line break where the second line should start, with about 20 characters a side at most.

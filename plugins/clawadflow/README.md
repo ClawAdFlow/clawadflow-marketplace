@@ -58,7 +58,7 @@ ClawAdFlow never publishes an ad and never changes an ad budget. It does not swa
 ## If something goes wrong
 
 - **Claude says the tools are missing.** Run `/mcp`, choose `clawadflow` and sign in again.
-- **"This connection reached its 30-day credit budget."** The limit you chose at sign-in is used up. Disconnect, connect again and choose a higher limit.
+- **"This connection reached its 30-day credit budget."** The limit you chose at sign-in is used up. Open **Connect** on clawadflow.com and press **Change limit**; nothing has to be connected again.
 - **A download link stopped working.** Links last about 15 minutes. Ask Claude for the file again.
 - **Anything else.** Ask Claude to "send feedback to ClawAdFlow", or see [support](https://clawadflow.com/support).
 

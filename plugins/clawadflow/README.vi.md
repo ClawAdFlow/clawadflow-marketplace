@@ -58,7 +58,7 @@ ClawAdFlow không tự đăng quảng cáo và không đổi ngân sách quảng
 ## Khi gặp trục trặc
 
 - **Claude báo không thấy công cụ.** Gõ `/mcp`, chọn `clawadflow` rồi đăng nhập lại.
-- **"This connection reached its 30-day credit budget."** Kết nối đã dùng hết hạn mức bạn chọn lúc đăng nhập. Hãy ngắt, nối lại và chọn hạn mức cao hơn.
+- **"This connection reached its 30-day credit budget."** Kết nối đã dùng hết hạn mức bạn chọn lúc đăng nhập. Mở trang **Kết nối** trên clawadflow.com và bấm **Đổi hạn mức**, không cần kết nối lại.
 - **Link tải không mở được.** Link có hạn khoảng 15 phút. Nhờ Claude lấy lại file.
 - **Việc khác.** Nhắn Claude "gửi góp ý cho ClawAdFlow", hoặc xem trang [trợ giúp](https://clawadflow.com/support).
 

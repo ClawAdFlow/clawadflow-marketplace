@@ -26,7 +26,7 @@ ClawAdFlow makes ads for a product: pictures, short videos, voice-overs, caption
 ## Credits
 
 - Not enough credits: `get_credits_link` gives the page to buy them. Pass its `url` on exactly as it is. No tool can buy credits.
-- "This connection reached its 30-day credit budget": the account may still have credits, but this connection has used its limit. The user disconnects, connects again and chooses a higher limit.
+- "This connection reached its 30-day credit budget": the account may still have credits, but this connection has used its limit. The user opens Connect on the website and presses Change limit; the answer carries the link. Nothing has to be connected again, and only the user can raise it.
 
 ## Guides
 
