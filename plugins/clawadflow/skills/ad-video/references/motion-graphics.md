@@ -4,7 +4,7 @@ Pixel-exact images and short animations written as HTML and CSS: social cards, p
 Tools: `draft_video`, `show_html_preview`, `render_html_image`, `render_html_video`, `create_template`, `render_template`, `merge_media`.
 
 Quick start from a brief
-- `draft_video` with a `brief` has a text model write a scene plan, lays it out as animated text and pictures, and saves a video project with one still per scene. It is not generated footage.
+- `draft_video` with a `brief` has a text model write a scene plan, lays it out as animated text and pictures, and saves a video project with one still per scene. It is not generated footage. A headline the user wants word for word goes in quotation marks; no-break spaces and one line break inside it are kept.
 - Change it in words: call it again with `project_id` and `changes`. Preview with `show_html_preview` and the `project_id`, then `render_video_project`.
 - Figures that are not in the brief are left out. Put prices and numbers in the brief yourself, and read every line before publishing.
 - Editing the page by hand ends the draft: later changes are then made by hand too.
