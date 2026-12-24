@@ -1,0 +1,16 @@
+{
+  "name": "clawadflow",
+  "displayName": "ClawAdFlow",
+  "version": "1.0.0",
+  "description": "Prepare ads for your products: ad images from your own product photo, headlines set as real text, short videos, voice-overs in Vietnamese and English, captions, ad copy and ad analysis. You see the price in credits first, and every generated video clip waits for your approval.",
+  "author": { "name": "ClawAdFlow", "url": "https://clawadflow.com" },
+  "homepage": "https://clawadflow.com",
+  "repository": "https://github.com/ClawAdFlow/clawadflow-marketplace",
+  "license": "MIT",
+  "keywords": ["ads", "ad-creative", "product-images", "video", "voice-over", "captions", "copywriting", "vietnamese"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://clawadflow.com/how-to-connect",
+  "supportUrl": "https://clawadflow.com/support",
+  "privacyPolicyUrl": "https://clawadflow.com/privacy",
+  "termsOfServiceUrl": "https://clawadflow.com/terms"
+}

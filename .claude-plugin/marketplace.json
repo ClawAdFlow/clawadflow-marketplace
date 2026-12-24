@@ -1,0 +1,17 @@
+{
+  "name": "clawadflow-marketplace",
+  "description": "ClawAdFlow for Claude: ad images, short videos, voice-overs, captions and ad copy from your own product photos.",
+  "owner": { "name": "ClawAdFlow", "url": "https://clawadflow.com" },
+  "plugins": [
+    {
+      "name": "clawadflow",
+      "source": "./plugins/clawadflow",
+      "description": "Prepare ads for your products: ad images from your own product photo, headlines set as real text, short videos, voice-overs in Vietnamese and English, captions, ad copy and ad analysis. You see the price in credits first, and every generated video clip waits for your approval.",
+      "homepage": "https://clawadflow.com",
+      "repository": "https://github.com/ClawAdFlow/clawadflow-marketplace",
+      "license": "MIT",
+      "keywords": ["ads", "ad-creative", "product-images", "video", "voice-over", "captions", "copywriting", "vietnamese"],
+      "category": "creative"
+    }
+  ]
+}
