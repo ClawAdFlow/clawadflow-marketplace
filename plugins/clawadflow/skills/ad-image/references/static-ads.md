@@ -21,4 +21,5 @@ Checks
 - One variable changes between variants.
 - Headline under 8 words where possible; long ones are shrunk to fit.
 - A headline of two lines breaks after a comma where it can. Without a comma it may split a Vietnamese word ("chậm / rãi"): join the syllables of each word with a no-break space (U+00A0), or put one line break where the second line should start, with about 20 characters a side at most.
+- The supporting line (`sub`) follows the same rule, but takes no line break of its own: it wraps differently in every size. Join the syllables of a word that must not be split ("bán kính") with a no-break space.
 - A font that is not installed on the server is replaced by a system font; the ad says so in checks.
