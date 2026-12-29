@@ -1,7 +1,7 @@
 {
   "name": "clawadflow",
   "displayName": "ClawAdFlow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prepare ads for your products: ad images from your own product photo, headlines set as real text, short videos, voice-overs in Vietnamese and English, captions, ad copy and ad analysis. You see the price in credits first, and every generated video clip waits for your approval.",
   "author": { "name": "ClawAdFlow", "url": "https://clawadflow.com" },
   "homepage": "https://clawadflow.com",
